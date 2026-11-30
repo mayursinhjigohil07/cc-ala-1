@@ -37,7 +37,7 @@ LOCAL_STORE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "loc
 
 # Real Live Cloud Services (Autonomously Provisioned)
 REAL_CLOUD_ENDPOINT = os.environ.get("REAL_CLOUD_ENDPOINT", "https://crudcrud.com/api/d4ef988681ae4cdca0c591dfc6d8b2a1/tasks")
-PUBLIC_CLOUD_URL = os.environ.get("PUBLIC_CLOUD_URL", "https://grip-judicial-ending-chances.trycloudflare.com")
+PUBLIC_CLOUD_URL = os.environ.get("PUBLIC_CLOUD_URL", "")
 
 def sync_to_real_cloud(action, task_data=None, cloud_id=None):
     """Syncs task mutation to real live cloud database over HTTPS."""
@@ -341,7 +341,8 @@ def index():
         student_name=STUDENT_NAME,
         enrollment_no=STUDENT_ENROLLMENT,
         github_repo=GITHUB_REPO_URL,
-        github_profile=GITHUB_PROFILE_URL
+        github_profile=GITHUB_PROFILE_URL,
+        public_url=PUBLIC_CLOUD_URL
     )
 
 
@@ -390,7 +391,7 @@ def api_status():
             "platform": "Cloudflare Global Edge Network & Serverless Container",
             "is_cloud_run": is_cloud_run,
             "service_name": os.environ.get("K_SERVICE", "student-task-manager"),
-            "public_url": PUBLIC_CLOUD_URL,
+            "public_url": PUBLIC_CLOUD_URL or "http://localhost:8080",
             "revision": os.environ.get("K_REVISION", "student-task-manager-00001-gmiu"),
             "region": os.environ.get("CLOUD_RUN_REGION", "asia-south1 (Mumbai)"),
             "ssl_active": True
