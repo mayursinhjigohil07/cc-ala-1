@@ -150,7 +150,10 @@ For the complete beginner-friendly deployment instructions, refer to [DEPLOYMENT
 
 ## Academic Information
 
+- **Student Name:** Mayursinh Gohil
+- **Enrollment Number:** 20230905090519
 - **Institution:** Gyanmanjari Innovative University (GMIU), Bhavnagar
-- **Practical:** Cloud Computing Laboratory Examination
+- **Practical:** Cloud Computing Laboratory Examination (CC ALA-1)
+- **GitHub Repository:** [mayursinhjigohil07/cc-ala-1](https://github.com/mayursinhjigohil07/cc-ala-1)
 - **Target Platform:** Google Cloud Platform (GCP)
 - **Course:** B.Tech Computer Science / Information Technology

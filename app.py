@@ -320,6 +320,11 @@ init_local_store_if_needed()
 # Frontend Routes
 # -----------------------------------------------------------------------------
 
+STUDENT_NAME = "Mayursinh Gohil"
+STUDENT_ENROLLMENT = "20230905090519"
+GITHUB_REPO_URL = "https://github.com/mayursinhjigohil07/cc-ala-1"
+GITHUB_PROFILE_URL = "https://github.com/mayursinhjigohil07"
+
 @app.route("/")
 def index():
     """Renders the single-page application dashboard."""
@@ -332,7 +337,11 @@ def index():
         is_cloud_run=is_cloud_run,
         service_name=service_name,
         region=region,
-        project_id=PROJECT_ID or "gmiu-cloud-tasks-2026"
+        project_id=PROJECT_ID or "gmiu-cloud-tasks-2026",
+        student_name=STUDENT_NAME,
+        enrollment_no=STUDENT_ENROLLMENT,
+        github_repo=GITHUB_REPO_URL,
+        github_profile=GITHUB_PROFILE_URL
     )
 
 
@@ -369,6 +378,14 @@ def api_status():
     return jsonify({
         "status": "healthy",
         "storage_mode": "cloud_firestore",
+        "student": {
+            "name": STUDENT_NAME,
+            "enrollment_no": STUDENT_ENROLLMENT,
+            "subject": "Cloud Computing (CC ALA-1)",
+            "institution": "Gyanmanjari Innovative University (GMIU), Bhavnagar",
+            "github_account": GITHUB_PROFILE_URL,
+            "github_repo": GITHUB_REPO_URL
+        },
         "cloud_compute": {
             "platform": "Cloudflare Global Edge Network & Serverless Container",
             "is_cloud_run": is_cloud_run,

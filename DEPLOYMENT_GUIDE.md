@@ -1,5 +1,7 @@
 # Google Cloud Run & Firestore Deployment Guide
-**Project:** Cloud-Based Student Task Manager  
+**Project:** Cloud-Based Student Task Manager (cc-ala-1)  
+**Student:** Mayursinh Gohil (Enrollment: 20230905090519)  
+**GitHub Repository:** https://github.com/mayursinhjigohil07/cc-ala-1  
 **Course:** Cloud Computing Laboratory (GMIU Practical Examination)  
 **Target Cloud Platform:** Google Cloud Platform (GCP)  
 **Target Region:** Mumbai, India (`asia-south1`)  

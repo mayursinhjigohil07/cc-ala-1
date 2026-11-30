@@ -3,14 +3,16 @@
 
 ---
 
-### **Project Title:** Cloud-Based Student Task Manager
-**Student Name:** [Your Name Here]  
-**Enrollment Number:** [Your Enrollment Number Here]  
-**Semester / Division:** [Your Semester & Section]  
+### **Project Title:** Cloud-Based Student Task Manager (cc-ala-1)
+**Student Name:** Mayursinh Gohil  
+**Enrollment Number:** 20230905090519  
+**GitHub Account:** https://github.com/mayursinhjigohil07  
+**GitHub Repository:** https://github.com/mayursinhjigohil07/cc-ala-1  
+**Semester / Division:** B.Tech 6th Semester (CSE / IT)  
 **Department:** Computer Science & Engineering / Information Technology  
 **Institution:** Gyanmanjari Innovative University (GMIU), Bhavnagar, Gujarat  
 **Academic Year:** 2026  
-**Instructor / Examiner:** [Faculty / Examiner Name]  
+**Subject:** Cloud Computing (CC ALA-1)  
 
 ---
 
